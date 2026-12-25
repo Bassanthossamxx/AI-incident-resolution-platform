@@ -402,6 +402,18 @@ Full interactive docs at http://localhost:8000/docs (schema also in [`openapi.js
 
 ## Testing, evaluation and CI
 
+> [!NOTE]
+> **This is a personal copy of the team project, without the team's credentials.** Some CI checks
+> are expected to fail here. The code that uses the keys is kept as it was built.
+>
+> | Check | Needs these repository secrets |
+> |---|---|
+> | Integration tests (the hybrid search tests) | `LITELLM_*` |
+> | Evaluation gate | `LITELLM_*` |
+> | Live ServiceNow tests | `SERVICENOW_*`, `INCIDENT_SYS_ID`, `INCIDENT_NUMBER` |
+>
+> `CI passed` also fails while any job above it fails.
+
 Tests are split by what they need; the list lives in `tests/conftest.py`.
 
 ```bash

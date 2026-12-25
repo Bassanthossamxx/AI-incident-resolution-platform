@@ -1,6 +1,6 @@
 # BARQ Agentic Incident Resolution Platform
 
-[![CI](https://github.com/MoHatemTC/barq-sprints-agentic-incident-resolution-platform-g2/actions/workflows/ci.yml/badge.svg?branch=development)](https://github.com/MoHatemTC/barq-sprints-agentic-incident-resolution-platform-g2/actions/workflows/ci.yml)
+[![CI](https://github.com/Bassanthossamxx/AI-incident-resolution-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Bassanthossamxx/AI-incident-resolution-platform/actions/workflows/ci.yml)
 
 An AI agent that resolves ServiceNow incidents on its own when it is safe to, and hands them to a
 human when it is not.

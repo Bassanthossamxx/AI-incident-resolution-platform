@@ -1,4 +1,6 @@
 # Integration tests for real embeddings + an in-memory Qdrant to run it use  "pytest tests/test_hybrid_search.py -v"
+import os
+
 import pytest
 from qdrant_client import QdrantClient, models
 
@@ -24,6 +26,9 @@ def client():
     whole module is skipped cleanly — this is an infrastructure issue, not a
     code bug, and should not count as a test failure.
     """
+    if not os.environ.get("LITELLM_BASE_URL"):
+        pytest.skip("needs a LiteLLM gateway: LITELLM_BASE_URL is not set")
+
     import httpx
 
     c = QdrantClient(":memory:")

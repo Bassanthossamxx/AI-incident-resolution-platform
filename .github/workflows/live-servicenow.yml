@@ -31,6 +31,8 @@ permissions:
 jobs:
   live-servicenow:
     name: Live ServiceNow tests
+    # Needs the team ServiceNow instance and its secrets
+    if: github.repository == 'MoHatemTC/barq-sprints-agentic-incident-resolution-platform-g2'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     services:
